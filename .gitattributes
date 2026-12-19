@@ -1,0 +1,6 @@
+# Normalize line endings across OSes
+* text=auto eol=lf
+
+# Prevent embedded CSS/JS in knitted HTML from skewing repo language stats
+*.html linguist-generated=true
+*.pdf binary
